@@ -34,3 +34,5 @@ LC 5V ESP8266 2/4-channel WIFI relay module equip with to ESP-01 WIFI module and
    Open：`A0-04-01-A5`
 
    Close：`A0-04-00-A4`
+
+[**Sample Code**](https://github.com/ajumalp/General/blob/master/LCTechTest.cpp)
