@@ -9,8 +9,14 @@ LC 5V ESP8266 2/4-channel WIFI relay module equip with to ESP-01 WIFI module and
 * Maximum transmission distance is 100m
 * Before connecting to power, keep switch S1 pressed and connect to power. 
 * This will start the device in Hotspot mode. The red LED indicates, it's in hotspot mode.
-* Connect you mobile to this hotspot
+* Connect your mobile to this hotspot
 * The device can be controlled through the ip. Normally the IP is 192.168.4.1. You can check this mobile WiFi config. 
+* Download app [WiFi Controller ESP8266](https://play.google.com/store/apps/details?id=com.mightyit.gops.wificontroller&hl=en) from play store
+* Enter above IP Address [`192.168.4.1`] and port `8080`
+* Press the new added device to move to next page
+* There you can see many buttons. Long press on any one of them 
+* Give a name, **Select HEX**, type command as mentioned below [`A0-01-01-A2`]
+* Save and press the button. 
 
 ### cellphone and WiFi module carry on router together
 * Signal transmission distance depends on router signal
@@ -33,4 +39,9 @@ LC 5V ESP8266 2/4-channel WIFI relay module equip with to ESP-01 WIFI module and
    * Open：`A0-04-01-A5`
    * Close：`A0-04-00-A4`
 
-[**Sample Code**](https://github.com/ajumalp/General/blob/master/LCTechTest.cpp)
+If you want to know how to control the relay, here is a [Sample Code](https://github.com/ajumalp/General/blob/master/LCTechTest.cpp). 
+
+**_If you upload this code to esp01, your old code will be removed and you cannot use relay module to have initial working_**
+
+***
+by [Erratum Solutions](https://erratums.com)
