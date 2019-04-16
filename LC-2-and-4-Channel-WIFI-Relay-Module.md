@@ -44,4 +44,4 @@ If you want to know how to control the relay, here is a [Sample Code](https://gi
 **_If you upload this code to esp01, your old code will be removed and you cannot use relay module to have initial working_**
 
 ***
-by [Erratum Solutions](https://erratums.com)
+by [Erratum Solutions™](https://erratums.com)
